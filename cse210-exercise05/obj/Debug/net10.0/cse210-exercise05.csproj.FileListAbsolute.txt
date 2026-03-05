@@ -1,0 +1,14 @@
+C:\Users\Dell\Desktop\byu\cse210\cse210-exercise05\bin\Debug\net10.0\cse210-exercise05.exe
+C:\Users\Dell\Desktop\byu\cse210\cse210-exercise05\bin\Debug\net10.0\cse210-exercise05.deps.json
+C:\Users\Dell\Desktop\byu\cse210\cse210-exercise05\bin\Debug\net10.0\cse210-exercise05.runtimeconfig.json
+C:\Users\Dell\Desktop\byu\cse210\cse210-exercise05\bin\Debug\net10.0\cse210-exercise05.dll
+C:\Users\Dell\Desktop\byu\cse210\cse210-exercise05\bin\Debug\net10.0\cse210-exercise05.pdb
+C:\Users\Dell\Desktop\byu\cse210\cse210-exercise05\obj\Debug\net10.0\cse210-exercise05.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Desktop\byu\cse210\cse210-exercise05\obj\Debug\net10.0\cse210-exercise05.AssemblyInfoInputs.cache
+C:\Users\Dell\Desktop\byu\cse210\cse210-exercise05\obj\Debug\net10.0\cse210-exercise05.AssemblyInfo.cs
+C:\Users\Dell\Desktop\byu\cse210\cse210-exercise05\obj\Debug\net10.0\cse210-exercise05.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Desktop\byu\cse210\cse210-exercise05\obj\Debug\net10.0\cse210-exercise05.dll
+C:\Users\Dell\Desktop\byu\cse210\cse210-exercise05\obj\Debug\net10.0\refint\cse210-exercise05.dll
+C:\Users\Dell\Desktop\byu\cse210\cse210-exercise05\obj\Debug\net10.0\cse210-exercise05.pdb
+C:\Users\Dell\Desktop\byu\cse210\cse210-exercise05\obj\Debug\net10.0\cse210-exercise05.genruntimeconfig.cache
+C:\Users\Dell\Desktop\byu\cse210\cse210-exercise05\obj\Debug\net10.0\ref\cse210-exercise05.dll
